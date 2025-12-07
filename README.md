@@ -1,6 +1,3 @@
-Here is a comprehensive `README.md` file based on the code and output you provided. It is structured to explain the theoretical background, the components of the simulation, installation instructions, and the interpretation of the results.
-
-***
 
 # Robust Rough Mean Field Games in Carbon Markets
 
